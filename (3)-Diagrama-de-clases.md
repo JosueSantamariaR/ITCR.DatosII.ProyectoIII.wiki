@@ -1,1 +1,1 @@
-.
+![](https://github.com/Santamix728/ITCR.DatosII.ProyectoIII/blob/main/Archivos/DiagramaTECFS.png).
