@@ -37,9 +37,9 @@ Es un ciclo que se va ejecutando mientras aún existan valores y va seleccionand
         `tamano--;`
 
 Huffman Code  
-El Huffman Code comprime y descomprime mensajes.
+El Huffman Code comprime y descomprime mensajes.  
 Compresión:  
-Ordena cada caracter del mensaje por frecuencia de forma ascendente en un priority_queue, luego se une cada nodo de caracter hasta formar un arbol. Al final, en la queue solo habrá un nodo root.
+Ordena cada caracter del mensaje por frecuencia de forma ascendente en un priority_queue, luego se une cada nodo de caracter hasta formar un arbol. Al final, en la queue solo habrá un nodo root.  
 Descompresión:  
 Una función recursiva recorre el arbol hasta llegar al nodo hoja el cual tiene el cracter.
 
